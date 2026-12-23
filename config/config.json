@@ -1,0 +1,72 @@
+{
+  "listeners": {
+    "http": "0.0.0.0:8080",
+    "ssh": "0.0.0.0:2222"
+  },
+  "upstreams": {
+    "frontend1": [
+      {
+        "host": "frontend1",
+        "port": 3000
+      }
+    ],
+    "frontend2": [
+      {
+        "host": "frontend2",
+        "port": 3000
+      }
+    ],
+    "frontend_pool": [
+      {
+        "host": "frontend1",
+        "port": 3000
+      },
+      {
+        "host": "frontend2",
+        "port": 3000
+      }
+    ],
+    "backend": [
+      {
+        "host": "backend",
+        "port": 8081
+      }
+    ],
+    "ssh_server": [
+      {
+        "host": "ssh-server",
+        "port": 22
+      }
+    ]
+  },
+  "routes": [
+    {
+      "domain": "myapp.ir",
+      "path": "/domain-test",
+      "upstream": "frontend1",
+      "load_balancer": "none"
+    },
+    {
+      "domain": "meow.ir",
+      "path": "/domain-test",
+      "upstream": "frontend2",
+      "load_balancer": "none"
+    },
+    {
+      "domain": "myapp.ir",
+      "path": "/website",
+      "upstream": "frontend_pool",
+      "load_balancer": "round_robin"
+    },
+    {
+      "domain": "myapp.ir",
+      "path": "/meow",
+      "upstream": "frontend2",
+      "load_balancer": "none"
+    }
+  ],
+  "rate_limit": {
+    "max_requests": 3,
+    "window_seconds": 60
+  }
+}

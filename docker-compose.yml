@@ -1,0 +1,86 @@
+services:
+  proxy:
+    build:
+      context: ./proxy
+      dockerfile: Dockerfile
+    container_name: proxy
+    ports:
+      - "8080:8080"
+      - "2222:2222"
+    depends_on:
+      - frontend1
+      - frontend2
+      - backend
+      - ssh-server
+    volumes:
+      - ./config:/app/config:ro
+      - ./logs:/app/logs
+    networks:
+      proxy-net:
+        aliases:
+          - myapp.ir
+          - meow.ir
+
+  frontend1:
+    build:
+      context: ./frontend1
+      dockerfile: Dockerfile
+    container_name: frontend1
+    depends_on:
+      - backend
+    networks:
+      - proxy-net
+
+  frontend2:
+    build:
+      context: ./frontend2
+      dockerfile: Dockerfile
+    container_name: frontend2
+    depends_on:
+      - backend
+    networks:
+      - proxy-net
+
+  backend:
+    build:
+      context: ./backend
+      dockerfile: Dockerfile
+    container_name: backend
+    networks:
+      - proxy-net
+
+  ssh-server:
+    build:
+      context: ./ssh-server
+      dockerfile: Dockerfile
+    container_name: ssh-server
+    networks:
+      - proxy-net
+
+  client1:
+    build:
+      context: ./clients
+      dockerfile: Dockerfile
+    container_name: client1
+    depends_on:
+      - proxy
+    stdin_open: true
+    tty: true
+    networks:
+      - proxy-net
+
+  client2:
+    build:
+      context: ./clients
+      dockerfile: Dockerfile
+    container_name: client2
+    depends_on:
+      - proxy
+    stdin_open: true
+    tty: true
+    networks:
+      - proxy-net
+
+networks:
+  proxy-net:
+    driver: bridge

@@ -1,0 +1,216 @@
+2026-12-19 13:16:24,048 INFO HTTP listener started on 0.0.0.0:8080
+2026-12-19 13:16:24,048 INFO SSH listener started on 0.0.0.0:2222
+2026-12-19 13:17:09,925 INFO request_id=5b17c759-b6a0-47b3-a2e2-437cd1acd254 client=172.18.0.1 method=GET host=myapp.ir path=/domain-test upstream=frontend1:3000 event=forward
+2026-12-19 13:17:10,008 INFO request_id=5b17c759-b6a0-47b3-a2e2-437cd1acd254 client=172.18.0.1 upstream=frontend1:3000 event=finished
+2026-12-19 13:17:50,248 INFO request_id=0b4c23c9-5144-4ea7-8efa-d421a0c9557d client=172.18.0.1 method=GET host=meow.ir path=/domain-test upstream=frontend2:3000 event=forward
+2026-12-19 13:17:50,293 INFO request_id=0b4c23c9-5144-4ea7-8efa-d421a0c9557d client=172.18.0.1 upstream=frontend2:3000 event=finished
+2026-12-19 13:18:19,161 INFO request_id=671ba711-d0f5-419e-b285-8297b7862114 client=172.18.0.1 method=GET host=myapp.ir path=/meow upstream=frontend2:3000 event=forward
+2026-12-19 13:18:19,168 INFO request_id=671ba711-d0f5-419e-b285-8297b7862114 client=172.18.0.1 upstream=frontend2:3000 event=finished
+2026-12-19 13:18:49,015 INFO request_id=1e3a1cc3-25ea-4a5f-8145-4ef5c0bb16d8 client=172.18.0.1 method=GET host=myapp.ir path=/website upstream=frontend1:3000 event=forward
+2026-12-19 13:18:49,035 INFO request_id=1e3a1cc3-25ea-4a5f-8145-4ef5c0bb16d8 client=172.18.0.1 upstream=frontend1:3000 event=finished
+2026-12-19 13:19:02,729 INFO request_id=8e0057c1-5aae-4e3a-94f6-aa75df8d3bbe client=172.18.0.1 method=GET host=myapp.ir path=/website upstream=frontend2:3000 event=forward
+2026-12-19 13:19:02,745 INFO request_id=8e0057c1-5aae-4e3a-94f6-aa75df8d3bbe client=172.18.0.1 upstream=frontend2:3000 event=finished
+2026-12-19 13:19:04,177 INFO request_id=9ed0ce43-d8c5-4142-987b-c376546f2e33 client=172.18.0.1 method=GET host=myapp.ir path=/website upstream=frontend1:3000 event=forward
+2026-12-19 13:19:04,183 INFO request_id=9ed0ce43-d8c5-4142-987b-c376546f2e33 client=172.18.0.1 upstream=frontend1:3000 event=finished
+2026-12-19 13:19:05,145 INFO request_id=d6c51e0c-a950-4cb7-95b1-3ec7883afc1f client=172.18.0.1 method=GET host=myapp.ir path=/website upstream=frontend2:3000 event=forward
+2026-12-19 13:19:05,152 INFO request_id=d6c51e0c-a950-4cb7-95b1-3ec7883afc1f client=172.18.0.1 upstream=frontend2:3000 event=finished
+2026-12-19 13:19:18,333 WARNING request_id=5f00d2ba-691b-4de1-a260-85e7cd3ba8b2 client=172.18.0.1 status=429
+2026-12-19 13:19:18,334 INFO request_id=5f00d2ba-691b-4de1-a260-85e7cd3ba8b2 client=172.18.0.1 upstream=- event=finished
+2026-12-19 13:19:24,694 WARNING request_id=f080eea2-57e4-44f4-8658-617649d49fa3 client=172.18.0.1 status=429
+2026-12-19 13:19:24,696 INFO request_id=f080eea2-57e4-44f4-8658-617649d49fa3 client=172.18.0.1 upstream=- event=finished
+2026-12-19 13:25:07,881 INFO request_id=2fc96630-b109-4c92-997d-09292b89c952 client=172.18.0.1 method=GET host=myapp.ir path=/website upstream=frontend1:3000 event=forward
+2026-12-19 13:25:07,890 INFO request_id=2fc96630-b109-4c92-997d-09292b89c952 client=172.18.0.1 upstream=frontend1:3000 event=finished
+2026-12-19 13:25:10,155 INFO request_id=1026d8bd-aec6-4ef0-9d5b-fe21eba1321e client=172.18.0.1 method=GET host=myapp.ir path=/website upstream=frontend2:3000 event=forward
+2026-12-19 13:25:10,163 INFO request_id=1026d8bd-aec6-4ef0-9d5b-fe21eba1321e client=172.18.0.1 upstream=frontend2:3000 event=finished
+2026-12-19 13:25:12,485 INFO request_id=b128eeec-a74f-4207-8d2d-99bb858dbc95 client=172.18.0.1 method=GET host=myapp.ir path=/website upstream=frontend1:3000 event=forward
+2026-12-19 13:25:12,491 INFO request_id=b128eeec-a74f-4207-8d2d-99bb858dbc95 client=172.18.0.1 upstream=frontend1:3000 event=finished
+2026-12-19 13:25:13,563 WARNING request_id=0fc31c60-4c32-43d2-981e-715ad3fb5a41 client=172.18.0.1 status=429
+2026-12-19 13:25:13,564 INFO request_id=0fc31c60-4c32-43d2-981e-715ad3fb5a41 client=172.18.0.1 upstream=- event=finished
+2026-12-19 13:25:17,841 WARNING request_id=a42f66eb-3f77-4a24-9bdf-86243107ca28 client=172.18.0.1 status=429
+2026-12-19 13:25:17,843 INFO request_id=a42f66eb-3f77-4a24-9bdf-86243107ca28 client=172.18.0.1 upstream=- event=finished
+2026-12-19 13:25:18,884 WARNING request_id=2e3fa894-ede6-4017-a678-27784be8df1f client=172.18.0.1 status=429
+2026-12-19 13:25:18,886 INFO request_id=2e3fa894-ede6-4017-a678-27784be8df1f client=172.18.0.1 upstream=- event=finished
+2026-12-19 13:27:15,674 INFO request_id=f325c2ff-9c72-4526-9d4d-dc66bcf617ec client=172.18.0.1 method=POST host=myapp.ir path=/domain-test upstream=frontend1:3000 event=forward
+2026-12-19 13:27:15,682 INFO request_id=f325c2ff-9c72-4526-9d4d-dc66bcf617ec client=172.18.0.1 upstream=frontend1:3000 event=finished
+2026-12-19 13:28:23,429 INFO request_id=d88b3fd7-6f32-48ff-b095-c4e349c18d2c client=172.18.0.1 method=GET host=myapp.ir path=/domain-test upstream=frontend1:3000 event=forward
+2026-12-19 13:28:23,435 INFO request_id=d88b3fd7-6f32-48ff-b095-c4e349c18d2c client=172.18.0.1 upstream=frontend1:3000 event=finished
+2026-12-19 13:32:16,749 INFO request_id=62aee431-d244-4296-9e6c-1b0714830e3b client=172.18.0.1 method=GET host=myapp.ir path=/domain-test upstream=frontend1:3000 event=forward
+2026-12-19 13:32:16,756 INFO request_id=62aee431-d244-4296-9e6c-1b0714830e3b client=172.18.0.1 upstream=frontend1:3000 event=finished
+2026-12-19 13:36:49,738 INFO request_id=80c55897-0adf-4e81-b2fb-3aa09f6adc50 client=172.18.0.1 method=GET host=myapp.ir path=/domain-test upstream=frontend1:3000 event=forward
+2026-12-19 13:36:49,781 INFO request_id=80c55897-0adf-4e81-b2fb-3aa09f6adc50 client=172.18.0.1 upstream=frontend1:3000 event=finished
+2026-12-19 13:45:32,431 INFO request_id=d975a3b5-d7f5-4ef5-bf43-37ecf410d472 client=172.18.0.7 method=GET host=myapp.ir path=/domain-test upstream=frontend1:3000 event=forward
+2026-12-19 13:45:32,438 INFO request_id=d975a3b5-d7f5-4ef5-bf43-37ecf410d472 client=172.18.0.7 upstream=frontend1:3000 event=finished
+2026-12-19 13:46:11,302 INFO request_id=100697f8-dea6-499a-8089-a849aeacd0af client=172.18.0.7 method=GET host=myapp.ir path=/domain-test upstream=frontend1:3000 event=forward
+2026-12-19 13:46:11,310 INFO request_id=100697f8-dea6-499a-8089-a849aeacd0af client=172.18.0.7 upstream=frontend1:3000 event=finished
+2026-12-19 13:46:12,919 INFO request_id=eae48101-7472-4de7-b7a0-6043ab614433 client=172.18.0.7 method=GET host=myapp.ir path=/domain-test upstream=frontend1:3000 event=forward
+2026-12-19 13:46:12,925 INFO request_id=eae48101-7472-4de7-b7a0-6043ab614433 client=172.18.0.7 upstream=frontend1:3000 event=finished
+2026-12-19 13:46:14,190 INFO request_id=1a357262-0836-48c4-8cf9-aafe2c7d3d32 client=172.18.0.7 method=GET host=myapp.ir path=/domain-test upstream=frontend1:3000 event=forward
+2026-12-19 13:46:14,196 INFO request_id=1a357262-0836-48c4-8cf9-aafe2c7d3d32 client=172.18.0.7 upstream=frontend1:3000 event=finished
+2026-12-19 13:46:19,526 WARNING request_id=6b54a7ca-7af7-4ce3-b34e-fe9edd530573 client=172.18.0.7 status=429
+2026-12-19 13:46:19,527 INFO request_id=6b54a7ca-7af7-4ce3-b34e-fe9edd530573 client=172.18.0.7 upstream=- event=finished
+2026-12-19 13:50:59,880 INFO request_id=fe0b8bf0-54ca-403b-8822-ec8e7f358976 client=172.18.0.7 method=GET host=myapp.ir path=/domain-test upstream=frontend1:3000 event=forward
+2026-12-19 13:50:59,887 INFO request_id=fe0b8bf0-54ca-403b-8822-ec8e7f358976 client=172.18.0.7 upstream=frontend1:3000 event=finished
+2026-12-19 13:51:01,449 INFO request_id=6738ec5e-1838-41b9-bb5b-fde835f87be4 client=172.18.0.7 method=GET host=myapp.ir path=/domain-test upstream=frontend1:3000 event=forward
+2026-12-19 13:51:01,455 INFO request_id=6738ec5e-1838-41b9-bb5b-fde835f87be4 client=172.18.0.7 upstream=frontend1:3000 event=finished
+2026-12-19 13:51:03,081 INFO request_id=873c8bb2-b51d-4980-962e-101a57953c80 client=172.18.0.7 method=GET host=myapp.ir path=/domain-test upstream=frontend1:3000 event=forward
+2026-12-19 13:51:03,088 INFO request_id=873c8bb2-b51d-4980-962e-101a57953c80 client=172.18.0.7 upstream=frontend1:3000 event=finished
+2026-12-19 13:51:04,340 INFO request_id=0c8b56e7-b456-4e78-ade6-faeed0559fb1 client=172.18.0.7 method=GET host=myapp.ir path=/domain-test upstream=frontend1:3000 event=forward
+2026-12-19 13:51:04,348 INFO request_id=0c8b56e7-b456-4e78-ade6-faeed0559fb1 client=172.18.0.7 upstream=frontend1:3000 event=finished
+2026-12-19 13:51:25,297 WARNING request_id=9f49de47-10b5-456d-907a-9c58734b8975 client=172.18.0.7 status=429
+2026-12-19 13:51:25,300 INFO request_id=9f49de47-10b5-456d-907a-9c58734b8975 client=172.18.0.7 upstream=- event=finished
+2026-12-19 13:52:10,600 INFO request_id=ead4ec18-a13c-47a5-834e-bc89e93847b2 client=172.18.0.7 method=GET host=myapp.ir path=/domain-test upstream=frontend1:3000 event=forward
+2026-12-19 13:52:10,608 INFO request_id=ead4ec18-a13c-47a5-834e-bc89e93847b2 client=172.18.0.7 upstream=frontend1:3000 event=finished
+2026-12-19 13:52:16,952 INFO request_id=ce8ed5f9-36c7-4533-a7c3-ace92ca634c6 client=172.18.0.7 method=GET host=myapp.ir path=/domain-test upstream=frontend1:3000 event=forward
+2026-12-19 13:52:16,959 INFO request_id=ce8ed5f9-36c7-4533-a7c3-ace92ca634c6 client=172.18.0.7 upstream=frontend1:3000 event=finished
+2026-12-19 13:52:21,076 INFO request_id=c2fc303d-41e4-4e35-bf76-d17b6e1d9311 client=172.18.0.7 method=GET host=myapp.ir path=/domain-test upstream=frontend1:3000 event=forward
+2026-12-19 13:52:21,084 INFO request_id=c2fc303d-41e4-4e35-bf76-d17b6e1d9311 client=172.18.0.7 upstream=frontend1:3000 event=finished
+2026-12-19 13:52:23,461 WARNING request_id=fce9b0ab-cab2-4900-92ea-a928ab18a482 client=172.18.0.7 status=429
+2026-12-19 13:52:23,463 INFO request_id=fce9b0ab-cab2-4900-92ea-a928ab18a482 client=172.18.0.7 upstream=- event=finished
+2026-12-19 13:53:43,084 INFO request_id=52658392-61eb-44de-9832-d695de83b067 client=172.18.0.7 method=GET host=myapp.ir path=/domain-test upstream=frontend1:3000 event=forward
+2026-12-19 13:53:43,091 INFO request_id=52658392-61eb-44de-9832-d695de83b067 client=172.18.0.7 upstream=frontend1:3000 event=finished
+2026-12-19 13:53:47,037 INFO request_id=111f593a-b323-4871-a6e7-7a143f22e48e client=172.18.0.7 method=GET host=myapp.ir path=/domain-test upstream=frontend1:3000 event=forward
+2026-12-19 13:53:47,044 INFO request_id=111f593a-b323-4871-a6e7-7a143f22e48e client=172.18.0.7 upstream=frontend1:3000 event=finished
+2026-12-19 13:53:48,865 INFO request_id=121a463b-42f1-4130-ba79-4017ff3559fa client=172.18.0.7 method=GET host=myapp.ir path=/domain-test upstream=frontend1:3000 event=forward
+2026-12-19 13:53:48,872 INFO request_id=121a463b-42f1-4130-ba79-4017ff3559fa client=172.18.0.7 upstream=frontend1:3000 event=finished
+2026-12-19 13:53:50,120 WARNING request_id=92369ad2-0773-48e1-861f-81caa3542cf4 client=172.18.0.7 status=429
+2026-12-19 13:53:50,122 INFO request_id=92369ad2-0773-48e1-861f-81caa3542cf4 client=172.18.0.7 upstream=- event=finished
+2026-12-19 13:53:54,581 INFO request_id=49cfe1a9-7b1b-41c3-9b6b-55ed50e22c0f client=172.18.0.6 method=GET host=myapp.ir path=/domain-test upstream=frontend1:3000 event=forward
+2026-12-19 13:53:54,588 INFO request_id=49cfe1a9-7b1b-41c3-9b6b-55ed50e22c0f client=172.18.0.6 upstream=frontend1:3000 event=finished
+2026-12-19 13:53:56,466 INFO request_id=d049cd82-bd9f-4747-b1b2-9dd08f3e798a client=172.18.0.6 method=GET host=myapp.ir path=/domain-test upstream=frontend1:3000 event=forward
+2026-12-19 13:53:56,471 INFO request_id=d049cd82-bd9f-4747-b1b2-9dd08f3e798a client=172.18.0.6 upstream=frontend1:3000 event=finished
+2026-12-19 13:53:59,561 WARNING request_id=7704a02f-5940-4899-b076-c35c37d891a3 client=172.18.0.7 status=429
+2026-12-19 13:53:59,563 INFO request_id=7704a02f-5940-4899-b076-c35c37d891a3 client=172.18.0.7 upstream=- event=finished
+2026-12-19 13:54:34,532 INFO request_id=6ac11cd6-5553-49b6-b2b1-d133d0940e1f client=172.18.0.6 method=GET host=myapp.ir path=/domain-test upstream=frontend1:3000 event=forward
+2026-12-19 13:54:34,538 INFO request_id=6ac11cd6-5553-49b6-b2b1-d133d0940e1f client=172.18.0.6 upstream=frontend1:3000 event=finished
+2026-12-19 13:54:35,763 INFO request_id=241fce46-e364-4da3-8737-ce177a294fbc client=172.18.0.6 method=GET host=myapp.ir path=/domain-test upstream=frontend1:3000 event=forward
+2026-12-19 13:54:35,769 INFO request_id=241fce46-e364-4da3-8737-ce177a294fbc client=172.18.0.6 upstream=frontend1:3000 event=finished
+2026-12-19 13:54:39,298 INFO request_id=5aae2bee-7978-43c3-97cd-183c4ea98e0c client=172.18.0.6 method=GET host=myapp.ir path=/domain-test upstream=frontend1:3000 event=forward
+2026-12-19 13:54:39,305 INFO request_id=5aae2bee-7978-43c3-97cd-183c4ea98e0c client=172.18.0.6 upstream=frontend1:3000 event=finished
+2026-12-19 13:54:41,403 WARNING request_id=9d568386-5f33-47a6-8022-17211e9e6e11 client=172.18.0.6 status=429
+2026-12-19 13:54:41,406 INFO request_id=9d568386-5f33-47a6-8022-17211e9e6e11 client=172.18.0.6 upstream=- event=finished
+2026-12-19 14:04:45,761 INFO connection_id=c95766f5-b011-4ff1-b899-44efd7e47796 client=172.18.0.7 event=ssh_connect target=ssh-server:22
+2026-12-19 14:05:23,478 INFO connection_id=c95766f5-b011-4ff1-b899-44efd7e47796 event=ssh_finished
+2026-12-19 14:06:48,955 INFO request_id=ba4670bc-abf0-4ea4-a7e9-4b0a9a0de65e client=172.18.0.6 method=GET host=myapp.ir path=/domain-test upstream=frontend1:3000 event=forward
+2026-12-19 14:06:48,966 INFO request_id=ba4670bc-abf0-4ea4-a7e9-4b0a9a0de65e client=172.18.0.6 upstream=frontend1:3000 event=finished
+2026-12-19 14:09:13,192 INFO connection_id=727b0c4d-908c-4950-b377-01bc8dcda2ba client=172.18.0.7 event=ssh_connect target=ssh-server:22
+2026-12-19 14:09:55,902 INFO request_id=692a30a9-0701-4ff9-8ce0-1f8ae9524cc2 client=172.18.0.6 method=GET host=myapp.ir path=/domain-test upstream=frontend1:3000 event=forward
+2026-12-19 14:09:55,910 INFO request_id=692a30a9-0701-4ff9-8ce0-1f8ae9524cc2 client=172.18.0.6 upstream=frontend1:3000 event=finished
+2026-12-19 14:12:05,967 INFO connection_id=727b0c4d-908c-4950-b377-01bc8dcda2ba event=ssh_finished
+2026-12-19 14:15:40,390 INFO request_id=344524ad-6852-499c-9304-8c0a2576e135 client=172.18.0.1 method=GET host=myapp.ir path=/domain-test upstream=frontend1:3000 event=forward
+2026-12-19 14:15:44,398 ERROR request_id=344524ad-6852-499c-9304-8c0a2576e135 upstream_error=[Errno -5] No address associated with hostname
+Traceback (most recent call last):
+  File "/app/server.py", line 74, in handle_http
+    with socket.create_connection(
+         ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/socket.py", line 841, in create_connection
+    for res in getaddrinfo(host, port, 0, SOCK_STREAM):
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/socket.py", line 978, in getaddrinfo
+    for res in _socket.getaddrinfo(host, port, family, type, proto, flags):
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+socket.gaierror: [Errno -5] No address associated with hostname
+2026-12-19 14:15:44,493 INFO request_id=344524ad-6852-499c-9304-8c0a2576e135 client=172.18.0.1 upstream=frontend1:3000 event=finished
+2026-12-19 14:16:45,803 INFO request_id=c462df44-8120-4d24-841d-cc46a925f22f client=172.18.0.1 method=GET host=myapp.ir path=/meow upstream=frontend2:3000 event=forward
+2026-12-19 14:16:45,827 INFO request_id=c462df44-8120-4d24-841d-cc46a925f22f client=172.18.0.1 upstream=frontend2:3000 event=finished
+2026-12-19 14:17:02,201 INFO request_id=2ca07e0e-357f-4dfc-8018-1e7074ed7d12 client=172.18.0.1 method=GET host=myapp.ir path=/meow upstream=frontend2:3000 event=forward
+2026-12-19 14:17:02,208 INFO request_id=2ca07e0e-357f-4dfc-8018-1e7074ed7d12 client=172.18.0.1 upstream=frontend2:3000 event=finished
+2026-12-19 14:17:05,376 INFO request_id=dfed70ea-78fb-48af-9270-f87aa3b6f16a client=172.18.0.1 method=GET host=myapp.ir path=/meow upstream=frontend2:3000 event=forward
+2026-12-19 14:17:05,383 INFO request_id=dfed70ea-78fb-48af-9270-f87aa3b6f16a client=172.18.0.1 upstream=frontend2:3000 event=finished
+2026-12-19 15:29:21,453 INFO SSH listener started on 0.0.0.0:2222
+2026-12-19 15:29:21,454 INFO HTTP listener started on 0.0.0.0:8081
+2026-12-19 15:30:36,354 INFO request_id=014ee5d8-fe3a-4cbc-9c60-7b778a8e305d client=172.18.0.7 method=GET host=myapp.ir path=/domain-test upstream=frontend1:3000 event=forward
+2026-12-19 15:30:36,401 INFO request_id=014ee5d8-fe3a-4cbc-9c60-7b778a8e305d client=172.18.0.7 upstream=frontend1:3000 event=finished
+2026-12-19 15:31:45,554 INFO SSH listener started on 0.0.0.0:2222
+2026-12-19 15:31:45,554 INFO HTTP listener started on 0.0.0.0:8080
+2026-12-19 15:36:11,510 INFO request_id=4886ed2e-9dac-4b51-b442-d8f2b37d7250 client=172.18.0.1 host=localhost:8080 path=/ status=404
+2026-12-19 15:36:11,512 INFO request_id=4886ed2e-9dac-4b51-b442-d8f2b37d7250 client=172.18.0.1 upstream=- event=finished
+2026-12-19 15:37:52,179 INFO request_id=2b9b2117-43c6-486e-8010-5722dd89db2e client=172.18.0.1 method=GET host=myapp.ir path=/website upstream=frontend1:3000 event=forward
+2026-12-19 15:37:52,218 INFO request_id=2b9b2117-43c6-486e-8010-5722dd89db2e client=172.18.0.1 upstream=frontend1:3000 event=finished
+2026-12-19 15:38:03,560 INFO request_id=3a24d2aa-0be9-4efb-8095-0cd7f84153a3 client=172.18.0.1 method=GET host=myapp.ir path=/website upstream=frontend2:3000 event=forward
+2026-12-19 15:38:03,583 INFO request_id=3a24d2aa-0be9-4efb-8095-0cd7f84153a3 client=172.18.0.1 upstream=frontend2:3000 event=finished
+2026-12-19 15:38:10,028 INFO request_id=0d834386-9a44-495c-86eb-06918fc1eb60 client=172.18.0.1 method=GET host=myapp.ir path=/website upstream=frontend1:3000 event=forward
+2026-12-19 15:38:10,036 INFO request_id=0d834386-9a44-495c-86eb-06918fc1eb60 client=172.18.0.1 upstream=frontend1:3000 event=finished
+2026-12-19 15:38:34,451 INFO request_id=ca155c7a-a94a-40ec-b3a5-e1ad91ebd1e7 client=172.18.0.1 method=GET host=myapp.ir path=/website upstream=frontend2:3000 event=forward
+2026-12-19 15:38:34,458 INFO request_id=ca155c7a-a94a-40ec-b3a5-e1ad91ebd1e7 client=172.18.0.1 upstream=frontend2:3000 event=finished
+2026-12-19 15:39:00,705 INFO request_id=fccd5d0a-5836-4a73-8a8d-7b0cffe7cfd7 client=172.18.0.1 method=GET host=myapp.ir path=/website upstream=frontend1:3000 event=forward
+2026-12-19 15:39:00,713 INFO request_id=fccd5d0a-5836-4a73-8a8d-7b0cffe7cfd7 client=172.18.0.1 upstream=frontend1:3000 event=finished
+2026-12-23 10:26:53,340 INFO SSH listener started on 0.0.0.0:2222
+2026-12-23 10:26:53,340 INFO HTTP listener started on 0.0.0.0:8080
+2026-12-23 10:29:40,892 INFO request_id=f2f6f9ee-db0d-43b3-863a-fc59d0afbba1 client=172.18.0.1 method=GET host=myapp.ir path=/domain-test upstream=frontend1:3000 event=forward
+2026-12-23 10:29:40,958 INFO request_id=f2f6f9ee-db0d-43b3-863a-fc59d0afbba1 client=172.18.0.1 upstream=frontend1:3000 event=finished
+2026-12-23 10:32:27,074 INFO HTTP listener started on 0.0.0.0:8080
+2026-12-23 10:32:27,075 INFO SSH listener started on 0.0.0.0:2222
+2026-12-23 10:32:54,854 INFO request_id=d80779e7-71f0-46d2-9584-7bc4fac323cf client=172.18.0.1 method=GET host=myapp.ir path=/domain-test upstream=frontend1:3000 event=forward
+2026-12-23 10:32:54,911 INFO request_id=d80779e7-71f0-46d2-9584-7bc4fac323cf client=172.18.0.1 upstream=frontend1:3000 event=finished
+2026-12-23 10:35:27,761 INFO SSH listener started on 0.0.0.0:2222
+2026-12-23 10:35:27,761 INFO HTTP listener started on 0.0.0.0:8081
+2026-12-23 10:36:45,211 INFO SSH listener started on 0.0.0.0:2222
+2026-12-23 10:36:45,211 INFO HTTP listener started on 0.0.0.0:8080
+2026-12-23 10:40:08,182 INFO request_id=b03782b5-df17-4a2f-af6e-28d2388c9366 client=172.18.0.1 method=GET host=myapp.ir path=/domain-test upstream=frontend1:3000 event=forward
+2026-12-23 10:40:08,215 INFO request_id=b03782b5-df17-4a2f-af6e-28d2388c9366 client=172.18.0.1 upstream=frontend1:3000 event=finished
+2026-12-23 10:40:23,538 INFO request_id=39959313-0e59-428d-b60e-37fea12b0456 client=172.18.0.1 method=GET host=meow.ir path=/domain-test upstream=frontend2:3000 event=forward
+2026-12-23 10:40:23,569 INFO request_id=39959313-0e59-428d-b60e-37fea12b0456 client=172.18.0.1 upstream=frontend2:3000 event=finished
+2026-12-23 10:41:27,998 INFO request_id=cb026c9a-10d2-4861-8d79-c0ed4c694658 client=172.18.0.1 method=GET host=myapp.ir path=/meow upstream=frontend2:3000 event=forward
+2026-12-23 10:41:28,004 INFO request_id=cb026c9a-10d2-4861-8d79-c0ed4c694658 client=172.18.0.1 upstream=frontend2:3000 event=finished
+2026-12-23 10:43:51,867 INFO request_id=fe84dcc4-d9da-4a0e-8096-210876f559d8 client=172.18.0.1 method=POST host=myapp.ir path=/domain-test upstream=frontend1:3000 event=forward
+2026-12-23 10:43:51,874 INFO request_id=fe84dcc4-d9da-4a0e-8096-210876f559d8 client=172.18.0.1 upstream=frontend1:3000 event=finished
+2026-12-23 10:44:20,349 INFO request_id=23cfa340-1971-4674-b28c-d2303cec4e13 client=172.18.0.1 method=POST host=myapp.ir path=/domain-test upstream=frontend1:3000 event=forward
+2026-12-23 10:44:20,355 INFO request_id=23cfa340-1971-4674-b28c-d2303cec4e13 client=172.18.0.1 upstream=frontend1:3000 event=finished
+2026-12-23 10:47:31,853 INFO request_id=6cd32d9d-a8b5-44b0-ad36-2f777cb07d57 client=172.18.0.1 method=GET host=myapp.ir path=/domain-test upstream=frontend1:3000 event=forward
+2026-12-23 10:47:31,859 INFO request_id=6cd32d9d-a8b5-44b0-ad36-2f777cb07d57 client=172.18.0.1 upstream=frontend1:3000 event=finished
+2026-12-23 10:49:19,902 INFO request_id=508ed498-d79d-403d-b242-22c52ee6b518 client=172.18.0.1 method=GET host=myapp.ir path=/domain-test upstream=frontend1:3000 event=forward
+2026-12-23 10:49:19,930 INFO request_id=508ed498-d79d-403d-b242-22c52ee6b518 client=172.18.0.1 upstream=frontend1:3000 event=finished
+2026-12-23 10:51:07,051 INFO request_id=e526a7c6-54ae-4906-8668-2443f49fb267 client=172.18.0.1 method=GET host=myapp.ir path=/website upstream=frontend1:3000 event=forward
+2026-12-23 10:51:07,058 INFO request_id=e526a7c6-54ae-4906-8668-2443f49fb267 client=172.18.0.1 upstream=frontend1:3000 event=finished
+2026-12-23 10:51:24,665 INFO request_id=965954f9-0daa-4493-aa9f-cd61b34bfc23 client=172.18.0.1 method=GET host=myapp.ir path=/website upstream=frontend2:3000 event=forward
+2026-12-23 10:51:24,672 INFO request_id=965954f9-0daa-4493-aa9f-cd61b34bfc23 client=172.18.0.1 upstream=frontend2:3000 event=finished
+2026-12-23 10:51:34,589 INFO request_id=90ce172c-9f31-419a-99ce-dcb546686b87 client=172.18.0.1 method=GET host=myapp.ir path=/website upstream=frontend1:3000 event=forward
+2026-12-23 10:51:34,595 INFO request_id=90ce172c-9f31-419a-99ce-dcb546686b87 client=172.18.0.1 upstream=frontend1:3000 event=finished
+2026-12-23 10:51:49,242 WARNING request_id=8549536c-5399-4853-bc46-5fed06f051b7 client=172.18.0.1 status=429
+2026-12-23 10:51:49,244 INFO request_id=8549536c-5399-4853-bc46-5fed06f051b7 client=172.18.0.1 upstream=- event=finished
+2026-12-23 10:52:02,579 INFO request_id=a0d0fdbf-39ee-41e2-ba0f-c5215e6273ce client=172.18.0.1 method=GET host=myapp.ir path=/website upstream=frontend2:3000 event=forward
+2026-12-23 10:52:02,585 INFO request_id=a0d0fdbf-39ee-41e2-ba0f-c5215e6273ce client=172.18.0.1 upstream=frontend2:3000 event=finished
+2026-12-23 10:54:20,457 INFO request_id=c81818b9-af4a-46e0-be03-bd997ce2e46c client=172.18.0.7 method=GET host=myapp.ir path=/domain-test upstream=frontend1:3000 event=forward
+2026-12-23 10:54:20,464 INFO request_id=c81818b9-af4a-46e0-be03-bd997ce2e46c client=172.18.0.7 upstream=frontend1:3000 event=finished
+2026-12-23 10:54:21,733 INFO request_id=bb88202d-b8de-4440-af88-d22559097762 client=172.18.0.7 method=GET host=myapp.ir path=/domain-test upstream=frontend1:3000 event=forward
+2026-12-23 10:54:21,740 INFO request_id=bb88202d-b8de-4440-af88-d22559097762 client=172.18.0.7 upstream=frontend1:3000 event=finished
+2026-12-23 10:54:22,877 INFO request_id=60150541-2595-4694-925f-360f844dd17a client=172.18.0.7 method=GET host=myapp.ir path=/domain-test upstream=frontend1:3000 event=forward
+2026-12-23 10:54:22,884 INFO request_id=60150541-2595-4694-925f-360f844dd17a client=172.18.0.7 upstream=frontend1:3000 event=finished
+2026-12-23 10:54:23,975 WARNING request_id=ae203ab7-27e1-4ee1-a0c5-65616be08163 client=172.18.0.7 status=429
+2026-12-23 10:54:23,977 INFO request_id=ae203ab7-27e1-4ee1-a0c5-65616be08163 client=172.18.0.7 upstream=- event=finished
+2026-12-23 10:54:29,947 WARNING request_id=94202101-5e0a-4334-971e-f1cf8f22010b client=172.18.0.7 status=429
+2026-12-23 10:54:29,949 INFO request_id=94202101-5e0a-4334-971e-f1cf8f22010b client=172.18.0.7 upstream=- event=finished
+2026-12-23 10:54:31,557 WARNING request_id=aa6a7973-aca3-4550-8059-674eb3f5155c client=172.18.0.7 status=429
+2026-12-23 10:54:31,559 INFO request_id=aa6a7973-aca3-4550-8059-674eb3f5155c client=172.18.0.7 upstream=- event=finished
+2026-12-23 10:54:35,374 INFO request_id=027d0508-af6f-4e1e-99bd-cde1569b864c client=172.18.0.8 method=GET host=myapp.ir path=/domain-test upstream=frontend1:3000 event=forward
+2026-12-23 10:54:35,380 INFO request_id=027d0508-af6f-4e1e-99bd-cde1569b864c client=172.18.0.8 upstream=frontend1:3000 event=finished
+2026-12-23 10:54:37,614 INFO request_id=13e830e1-ab25-4610-86f6-3f0553ce0f62 client=172.18.0.8 method=GET host=myapp.ir path=/domain-test upstream=frontend1:3000 event=forward
+2026-12-23 10:54:37,620 INFO request_id=13e830e1-ab25-4610-86f6-3f0553ce0f62 client=172.18.0.8 upstream=frontend1:3000 event=finished
+2026-12-23 10:54:41,144 WARNING request_id=40778da7-7aaf-4e5e-b5c8-db8d4dc64692 client=172.18.0.7 status=429
+2026-12-23 10:54:41,147 INFO request_id=40778da7-7aaf-4e5e-b5c8-db8d4dc64692 client=172.18.0.7 upstream=- event=finished
+2026-12-23 10:54:45,918 INFO request_id=e0cee771-8600-4061-80f0-8fdd8b78579a client=172.18.0.8 method=GET host=myapp.ir path=/domain-test upstream=frontend1:3000 event=forward
+2026-12-23 10:54:45,925 INFO request_id=e0cee771-8600-4061-80f0-8fdd8b78579a client=172.18.0.8 upstream=frontend1:3000 event=finished
+2026-12-23 10:54:48,495 WARNING request_id=223ec95e-645e-41a9-8248-91ca5ec782ed client=172.18.0.8 status=429
+2026-12-23 10:54:48,497 INFO request_id=223ec95e-645e-41a9-8248-91ca5ec782ed client=172.18.0.8 upstream=- event=finished
+2026-12-23 10:56:34,353 INFO connection_id=9f206523-3d17-4e7e-97c4-d628beaa4819 client=172.18.0.7 event=ssh_connect target=ssh-server:22
+2026-12-23 10:57:45,780 INFO request_id=11d98675-3045-4cf7-bc46-1b6972a93a12 client=172.18.0.8 method=GET host=myapp.ir path=/domain-test upstream=frontend1:3000 event=forward
+2026-12-23 10:57:45,789 INFO request_id=11d98675-3045-4cf7-bc46-1b6972a93a12 client=172.18.0.8 upstream=frontend1:3000 event=finished
+2026-12-23 10:58:39,316 INFO connection_id=9f206523-3d17-4e7e-97c4-d628beaa4819 event=ssh_finished
+2026-12-23 10:59:13,265 INFO request_id=06f59eec-cfb4-4d43-b7cb-2ba6c96071a1 client=172.18.0.1 method=GET host=myapp.ir path=/domain-test upstream=frontend1:3000 event=forward
+2026-12-23 10:59:17,271 ERROR request_id=06f59eec-cfb4-4d43-b7cb-2ba6c96071a1 upstream_error=[Errno -5] No address associated with hostname
+Traceback (most recent call last):
+  File "/app/server.py", line 74, in handle_http
+    with socket.create_connection(
+         ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/socket.py", line 841, in create_connection
+    for res in getaddrinfo(host, port, 0, SOCK_STREAM):
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/socket.py", line 978, in getaddrinfo
+    for res in _socket.getaddrinfo(host, port, family, type, proto, flags):
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+socket.gaierror: [Errno -5] No address associated with hostname
+2026-12-23 10:59:17,327 INFO request_id=06f59eec-cfb4-4d43-b7cb-2ba6c96071a1 client=172.18.0.1 upstream=frontend1:3000 event=finished
+2026-12-23 10:59:49,584 INFO request_id=ccde66c8-229c-4fb5-8ea4-57c6c4904e09 client=172.18.0.1 method=GET host=myapp.ir path=/meow upstream=frontend2:3000 event=forward
+2026-12-23 10:59:49,590 INFO request_id=ccde66c8-229c-4fb5-8ea4-57c6c4904e09 client=172.18.0.1 upstream=frontend2:3000 event=finished
+2026-12-23 11:02:44,351 INFO request_id=1c04f726-a7fa-4a13-94be-c05e2482d962 client=172.18.0.1 method=GET host=myapp.ir path=/domain-test upstream=frontend1:3000 event=forward
+2026-12-23 11:02:44,367 INFO request_id=1c04f726-a7fa-4a13-94be-c05e2482d962 client=172.18.0.1 upstream=frontend1:3000 event=finished
